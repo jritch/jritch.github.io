@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hang out</title>
+<meta name="description" content="A little animated anime character on a rooftop. Pick something from the board and see what happens.">
+<meta name="theme-color" content="#1976e0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Yusei+Magic&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="scene" role="img" aria-label="An anime character with a swept-up brown quiff, blue eyes and a black T-shirt, standing on a rooftop under a summer sky."></canvas>
+  <section id="board" aria-labelledby="title">
+    <div class="slate">
+      <h1 id="title">What should we do?</h1>
+      <ul id="actions"></ul>
+    </div>
+    <div class="tray" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+  </section>
+  <p id="live" class="sr" aria-live="polite"></p>
+  <noscript><p class="noscript">This page draws its character with JavaScript, so it needs scripts turned on.</p></noscript>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
